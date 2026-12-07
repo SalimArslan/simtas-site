@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simtaş Veen Granit</title>
+<link rel="icon" href="favicon.png">
+<meta name="description" content="Simtaş Veen Granit – Ordu'da granit, porselen ve kuvars mutfak tezgahı, banyo lavabosu ve masa uygulamaları.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, zanaatkâr, güven veren yerel atölye
+   IDEA: taş plaka kartelası — siyah vitrin üzerinde altın etiketli numuneler
+   PICTURE: Simtaş'ın kendi uygulama fotoğraflarından yan yana plaka kolajı
+   COLOUR and TYPE: logodaki siyah + altın, taşın beyazı; Jost (logodaki geometrik harfler)
+   LAYOUT: tam genişlik siyah bantlar, açık taş bandında kartela ızgarası */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#0d0d0c);--ink:light-dark(#151514,#ecebe7);--mute:light-dark(#5d5b56,#a19e96);--line:light-dark(#dddad3,#2a2926);--card:light-dark(#fff,#171716);--gold:#c9a24a;--gold2:#e7c873;--black:#0b0b0a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:500}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:14px 0 0;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--gold);transition:background .2s}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#141005;border:0}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,11,10,.92);backdrop-filter:blur(8px);color:#eee;border-bottom:1px solid #26241f}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{font-weight:600;letter-spacing:.02em;color:var(--gold2)}.brand small{display:block;font-size:12px;color:#aaa;margin-top:-4px}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:15px;color:#ddd;padding:8px 0}.links a:hover{color:var(--gold2)}
+@media(max-width:700px){.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;gap:18px}.links a{flex:none}.nav .btn{min-height:40px;padding:0 14px;font-size:14px}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.jpg" alt="Simtaş Veen Granit logosu"><span><b>SİMTAŞ</b><small>Veen Granit · Ordu</small></span></a>
+  <nav class="links"><a href="#hizmetler">Hizmetler</a><a href="#urunler">Ürünler</a><a href="#projeler">Projeler</a><a href="#atolye">Atölye</a><a href="#iletisim">İletişim</a></nav>
+  <a class="btn gold" href="https://wa.me/905350168884">WhatsApp</a>
+</div></header>
+
+<style>
+.hero{background:var(--black);color:#f1efe9;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,64px);font-weight:500}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{color:#bdb9ae;font-size:18px;max-width:46ch;margin:18px 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn:not(.gold){color:#f1efe9}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;color:#bdb9ae;font-size:14px}
+.facts b{display:block;color:#fff;font-size:22px;font-weight:500}
+.collage{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:200px 200px;gap:10px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.collage .a{grid-column:1/3;grid-row:1/3}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.collage{grid-template-rows:150px 150px}}
+@media(max-width:480px){.collage{grid-template-rows:120px 120px}}
+</style>
+<section class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>Mutfağınızın taşını <em>Ordu'da</em> ölçüyor, kesiyor, uyguluyoruz.</h1>
+    <p>Granit, porselen ve kuvars tezgah; banyo lavabosu, yemek masası ve bar tezgahı. Kendi atölyemizde ölçüye özel işçilik.</p>
+    <div class="cta"><a class="btn gold" href="#iletisim">Ücretsiz keşif ve teklif</a><a class="btn" href="#urunler">Taş kartelası</a></div>
+    <div class="facts"><span><b>5</b>marka / ürün ailesi</span><span><b>Porselen · Kuvars · Granit</b>tezgah seçenekleri</span><span><b>Altınordu</b>Karapınar OSB</span></div>
+  </div>
+  <div class="collage">
+    <img class="a" src="img/mutfak-calacatta.jpg" alt="Beyaz mermer desenli tezgah ve fayans uygulaması">
+    <img src="img/lavabo.jpg" alt="Mermer desenli çift armatürlü banyo lavabosu">
+    <img src="img/yemek-masasi.jpg" alt="Mermer desenli yemek masası">
+  </div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:34px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.svc img{width:100%;height:190px;object-fit:cover;display:block}
+.svc div{padding:16px 18px 20px}.svc h3{font-size:20px}.svc p{margin:6px 0 0;color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="hizmetler"><div class="wrap">
+  <h2>Ne yapıyoruz</h2>
+  <p class="lead">Ölçü alımından plaka seçimine, kesimden montaja kadar tezgahınızın her adımı tek elden.</p>
+  <div class="svc">
+    <article><img src="img/ada-tezgah-gri.jpg" alt="Gri ada mutfak tezgahı" loading="lazy"><div><h3>Mutfak tezgahı</h3><p>L, U ve ada tezgah; ocak ve evye kesimleri, eviyeye uygun detaylar.</p></div></article>
+    <article><img src="img/mutfak-krem.jpg" alt="Krem tezgah ve tezgah arası" loading="lazy"><div><h3>Tezgah arası kaplama</h3><p>Tezgahla aynı plakadan, damar devamlılığı gözetilerek duvar kaplaması.</p></div></article>
+    <article><img src="img/lavabo.jpg" alt="Banyo lavabosu" loading="lazy" style="object-position:center 60%"><div><h3>Banyo ve lavabo</h3><p>Ölçüye özel gömme veya oluklu lavabo, banyo tezgahı ve dolap üstü.</p></div></article>
+    <article><img src="img/bar-tezgah.jpg" alt="Bar tezgahı" loading="lazy"><div><h3>Masa ve bar tezgahı</h3><p>Yemek masası tablası, kafe ve bar tezgahları, ticari projeler.</p></div></article>
+  </div>
+</div></section>
+
+<style>
+.prod{background:var(--black);color:#f1efe9}
+.prod .lead{color:#bdb9ae}
+.tabs{display:flex;gap:8px;margin:30px 0 14px;overflow-x:auto;padding-bottom:4px}
+.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3a3730;background:transparent;color:#ddd;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);color:#141005;border-color:var(--gold)}
+.binfo{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 40px;padding:18px 0 22px;border-bottom:1px solid #2a2926}
+.binfo h3{font-size:26px}.binfo p{margin:6px 0 0;color:#bdb9ae}
+.binfo dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px}.binfo dt{color:#8f8b80}.binfo dd{margin:0}
+@media(max-width:760px){.binfo{grid-template-columns:1fr}}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.tools input,.tools select{min-height:44px;font:16px Jost,sans-serif;padding:0 14px;border-radius:8px;border:1px solid #3a3730;background:#151513;color:#eee}
+.tools input{flex:1 1 220px}
+.count{align-self:center;color:#8f8b80;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.sw{background:#151513;border:1px solid #26241f;border-radius:8px;overflow:hidden}
+.sw img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;background:#222}
+.sw div{padding:9px 11px 11px}.sw b{display:block;font-weight:500;font-size:15px;line-height:1.25}.sw small{color:#8f8b80;font-size:13px}
+.empty{color:#8f8b80;padding:30px 0}
+.note{color:#8f8b80;font-size:13px;margin-top:18px}
+</style>
+<section class="prod band" id="urunler"><div class="wrap">
+  <h2>Çalıştığımız taşlar</h2>
+  <p class="lead">Porselen, kuvars ve doğal granitte geniş renk seçeneği. Plakayı birlikte seçiyor, numuneyi atölyemizde gösteriyoruz.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="binfo" id="binfo"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Renk ara: calacatta, siyah, beyaz…" aria-label="Renk ara">
+    <select id="tone" aria-label="Ton"><option value="">Tüm tonlar</option><option value="w">Beyaz / açık</option><option value="g">Gri</option><option value="k">Siyah / koyu</option><option value="b">Bej / kahve</option><option value="y">Altın damarlı</option><option value="c">Renkli (yeşil, mavi, kırmızı)</option></select>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Görseller üretici kataloglarından alınmıştır; ekranda renk farkı olabilir, plakayı showroomda veya numunede inceleyin. Görseli büyütmek için çift tıklayın. Marka adları sahiplerine aittir.</p>
+</div></section>
+
+<style>
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:30px}
+.gal figure{flex:0 0 clamp(240px,32vw,380px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;height:320px;object-fit:cover;border-radius:8px;display:block}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.galnav{display:flex;gap:8px;margin-top:6px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+</style>
+<section class="band" id="projeler"><div class="wrap">
+  <div class="head"><div><h2>Uygulamalarımızdan</h2><p class="lead">Ordu ve çevresinde teslim ettiğimiz işlerden birkaçı. Daha fazlası Instagram'da.</p></div>
+  <div class="galnav"><button id="prev" aria-label="Önceki">‹</button><button id="next" aria-label="Sonraki">›</button></div></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Proje galerisi"></div>
+  <p><a class="btn" href="https://www.instagram.com/simtasgranit/">Instagram'da @simtasgranit</a></p>
+</div></section>
+
+<style>
+.shop{background:light-dark(#ebe8e1,#141413)}
+.shop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.shop img{width:100%;height:420px;object-fit:cover;border-radius:10px}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.steps i{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold)}
+.steps b{display:block;font-weight:500;font-size:18px}.steps span{color:var(--mute)}
+@media(max-width:800px){.shop .wrap{grid-template-columns:1fr}.shop img{height:300px}}
+</style>
+<section class="shop band" id="atolye"><div class="wrap">
+  <img src="img/atolye.jpg" alt="Simtaş atölyesinde lavabo kesimi yapılan plaka" loading="lazy">
+  <div>
+    <h2>Kendi atölyemizde işliyoruz</h2>
+    <p class="lead">Plakalar Karapınar OSB'deki atölyemizde kesilir, kenarı işlenir, ocak ve lavabo boşlukları açılır.</p>
+    <ol class="steps">
+      <li><i>1</i><div><b>Keşif ve ölçü</b><span>Mutfağınızın ölçüsünü yerinde alıyoruz.</span></div></li>
+      <li><i>2</i><div><b>Taş seçimi</b><span>Bütçe ve kullanıma göre porselen, kuvars ya da granit.</span></div></li>
+      <li><i>3</i><div><b>Kesim ve işçilik</b><span>Ölçüye göre kesim, kenar profili, evye ve ocak açılımı.</span></div></li>
+      <li><i>4</i><div><b>Montaj</b><span>Yerinde uygulama ve son kontroller.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--black);color:#f1efe9}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.contact .lead{color:#bdb9ae}
+.info{display:grid;gap:18px;margin-top:26px}
+.info div{border-left:2px solid var(--gold);padding-left:14px}.info small{color:#8f8b80;display:block}.info a{text-decoration:none}
+form{background:#151513;border:1px solid #2a2926;border-radius:12px;padding:clamp(18px,3vw,28px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:#bdb9ae}
+form input,form select,form textarea{font:16px Jost,sans-serif;padding:12px 14px;border-radius:8px;border:1px solid #3a3730;background:#0d0d0c;color:#eee;min-height:46px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:800px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+#sendLink{justify-content:center}
+.fine{font-size:13px;color:#8f8b80;margin:0}
+</style>
+<section class="contact band" id="iletisim"><div class="wrap">
+  <div>
+    <h2>Teklif alın</h2>
+    <p class="lead">Ölçülerinizi ve istediğiniz taşı yazın, size dönelim. Atölyemize de bekleriz.</p>
+    <div class="info">
+      <div><small>Telefon / WhatsApp</small><a href="tel:+905350168884">0535 016 88 84</a></div>
+      <div><small>Adres</small>Karapınar OSB Mah. 1167 Sok. No:8/B2<br>Altınordu / ORDU<br><a href="https://www.google.com/maps/search/?api=1&query=Karap%C4%B1nar+OSB+1167+Sokak+Alt%C4%B1nordu+Ordu" style="color:var(--gold2)">Haritada aç →</a></div>
+      <div><small>Instagram</small><a href="https://www.instagram.com/simtasgranit/">@simtasgranit</a></div>
+    </div>
+  </div>
+  <form id="f">
+    <div class="two"><label>Ad soyad<input id="fn" autocomplete="name" required></label><label>Telefon<input id="fp" type="tel" autocomplete="tel"></label></div>
+    <div class="two"><label>İş türü<select id="ft"><option>Mutfak tezgahı</option><option>Banyo / lavabo</option><option>Masa / bar tezgahı</option><option>Tezgah arası kaplama</option><option>Diğer</option></select></label>
+    <label>Malzeme<select id="fm"><option>Henüz karar vermedim</option><option>Porselen</option><option>Kuvars</option><option>Granit</option></select></label></div>
+    <label>Ölçüler ve notlar<textarea id="fx" rows="4" placeholder="Örn. L tezgah, 320 + 180 cm, ocak ve evye kesimi"></textarea></label>
+    <a class="btn gold" id="sendLink" href="https://wa.me/905350168884">WhatsApp ile gönder</a>
+    <p class="fine">Mesajınız WhatsApp'ta hazır olarak açılır, siz gönderirsiniz.</p>
+  </form>
+</div></section>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,5,5,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 70px}
+.lb.on{display:flex}
+.lb img{min-width:min(520px,92vw);max-width:min(1100px,100%);max-height:100%;object-fit:contain;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.6);image-rendering:auto}
+.lb p{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#eee;margin:0;padding:0 70px}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid #444;background:#151513;color:#eee;font-size:22px;cursor:pointer}
+.lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.zoomable img,.gal img,.collage img,.svc img{cursor:zoom-in}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Büyük görsel"><button class="x" id="lbx" aria-label="Kapat">×</button><button class="pv" id="lbp" aria-label="Önceki">‹</button><img id="lbi" alt=""><button class="nx" id="lbn" aria-label="Sonraki">›</button><p id="lbc"></p></div>
+
+<style>
+footer{background:#070707;color:#8f8b80;font-size:14px;padding:26px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap"><span>© <span id="yr"></span> Simtaş Veen Granit · Altınordu / Ordu</span><span>Granit · Porselen · Kuvars tezgah</span></div></footer>
+
+<script src="data.js"></script>
+
+<script>
+{
+const B=[
+ {id:'lamar',name:'Lamar® Porselen',type:'Porselen',desc:'Isıya, neme ve lekeye dayanıklı porselen tezgah; büyük plakada kesintisiz desen ve bookmatch uygulaması.',spec:[['Ebat','320×160 / 320×80 cm'],['Kalınlık','12 / 15 mm'],['Kullanım','Mutfak, banyo, duvar kaplama']]},
+ {id:'belenco',name:'Belenco Kuvars',type:'Kuvars',desc:'Kuvars yüzey: sert, gözeneksiz ve bakımı kolay. Mermer görünümünden düz renklere geniş seçim.',spec:[['Malzeme','Kuvars yüzey'],['Kullanım','Mutfak ve banyo tezgahı']]},
+ {id:'aeterna',name:'Anatolia · AETERNA',type:'Porselen',desc:'Mermer, traverten, oniks ve terrazzo dokularında porselen yüzeyler; bookmatch ve monokrom seçenekleri.',spec:[['Renk','59 renk'],['Kalınlık','12 mm / 6 mm'],['Yüzey','Parlak, honlu, saten, silk, organik mat']]},
+ {id:'coante',name:'Coante',type:'Mineral yüzey',desc:'Mermer, oniks, beton ve ahşap görünümlü mineral yüzeyler. Dört koleksiyon: Arteo, Essence, Krearte, Lumina.',spec:[['Koleksiyon','Arteo · Essence · Krearte · Lumina'],['Tasarım','228 yüzey'],['Kullanım','Tezgah, banyo, duvar, zemin']]},
+ {id:'granit',name:'Doğal Granit',type:'Granit',desc:'Yerli ve ithal doğal granitler: çizilmeye ve ısıya en dayanıklı tezgah malzemelerinden. Her plaka doğal olarak birbirinden farklıdır.',spec:[['Menşe','Türkiye, Brezilya, Hindistan, İskandinavya ve diğerleri'],['Kullanım','Mutfak tezgahı, merdiven, denizlik, dış mekan']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const items=B.map(b=>D[b.id].map(([nm,f,t])=>{const m=nm.match(/^(.*?)\s(\d{4})$/);return{name:m?m[1]:nm,code:m?m[2]:'',col:'',t,f}}));
+const ld={};const need=n=>ld[n]||(ld[n]=new Promise((res,rej)=>{const s=document.createElement('script');s.src=n+'.js';s.onload=res;s.onerror=()=>{delete ld[n];rej()};document.head.appendChild(s)}));
+const parts=id=>id==='coante'?['coante1','coante2']:[id];
+function fill(){grid.querySelectorAll('img[data-f]').forEach(i=>{const u=(window.T||{})[i.dataset.f];if(u&&i.src!==u)i.src=u})}
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),binfo=document.getElementById('binfo'),q=document.getElementById('q'),toneSel=document.getElementById('tone'),count=document.getElementById('count');
+let cur=0;try{cur=Math.max(0,B.findIndex(b=>b.id===localStorage.getItem('simtas-tab')))}catch(e){}
+tabs.innerHTML=B.map((b,i)=>`<button role="tab" id="t-${b.id}" aria-selected="${i===cur}">${esc(b.name)}</button>`).join('');
+function render(){const b=B[cur],qq=q.value.trim().toLocaleLowerCase('tr'),tv=toneSel.value;
+ binfo.innerHTML=`<div><h3>${esc(b.name)}</h3><p>${esc(b.desc)}</p></div><dl><dt>Tür</dt><dd>${esc(b.type)}</dd>${b.spec.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+ const L=items[cur].filter(it=>(!qq||it.name.toLocaleLowerCase('tr').includes(qq)||(qq==='siyah'&&it.t==='k')||(qq==='beyaz'&&it.t==='w')||(qq==='gri'&&it.t==='g'))&&(!tv||it.t===tv));
+ count.textContent=`${L.length} renk`;
+ grid.innerHTML=L.length?L.map(it=>`<div class="sw"><img data-f="${it.f}" src="${(window.T||{})[it.f]||'data:,'}" alt="${esc(it.name)} – ${esc(b.name)}" loading="lazy" data-cap="${esc(it.name)} · ${esc(b.name)}"><div><b>${esc(it.name)}</b><small>${esc([it.code,it.col].filter(Boolean).join(' · ')||b.type)}</small></div></div>`).join(''):'<p class="empty">Bu filtreye uyan renk yok. Aramayı temizleyin ya da başka bir ton seçin.</p>';
+ [...tabs.children].forEach((x,i)=>x.setAttribute('aria-selected',i===cur));
+ Promise.all(parts(b.id).map(p=>need('tas-'+p))).then(fill).catch(()=>{})}
+tabs.addEventListener('click',e=>{const btn=e.target.closest('button');if(!btn)return;cur=[...tabs.children].indexOf(btn);try{localStorage.setItem('simtas-tab',B[cur].id)}catch(e){}render()});
+q.addEventListener('input',render);toneSel.addEventListener('change',render);render();
+
+const G=[['mutfak-calacatta','Beyaz mermer görünümlü tezgah ve tezgah arası'],['ada-tezgah-gri','Gri ada tezgahlı açık mutfak'],['mutfak-beyaz-mermer','Altın damarlı beyaz tezgah ve duvar'],['lavabo','Oluklu banyo lavabosu, duvardan armatür'],['bar-tezgah','Taş duvar önünde bar tezgahı'],['yemek-masasi','Mermer desenli yemek masası'],['mutfak-krem','Deniz manzaralı krem mutfak'],['mutfak-antrasit','Antrasit mutfakta koyu tezgah ve ada'],['granit-tezgah','Gri granit L tezgah'],['mutfak-beyaz','Beyaz tezgah ve tezgah arası'],['mutfak-bej','Bej U mutfak tezgahı']];
+const gal=document.getElementById('gal');
+gal.innerHTML=G.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${esc(c)}" data-cap="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const step=d=>gal.scrollBy({left:d*(gal.firstElementChild.offsetWidth+12),behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const link=document.getElementById('sendLink'),f=document.getElementById('f');
+function upd(){const v=id=>document.getElementById(id).value.trim();const msg=`Merhaba Simtaş, teklif almak istiyorum.\nAd: ${v('fn')}\nTelefon: ${v('fp')}\nİş: ${v('ft')}\nMalzeme: ${v('fm')}\nNot: ${v('fx')}`;link.href='https://wa.me/905350168884?text='+encodeURIComponent(msg)}
+f.addEventListener('input',upd);f.addEventListener('submit',e=>e.preventDefault());upd();
+
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');let set=[],idx=0,last=null;
+function show(){const im=set[idx];lbi.src=im.currentSrc||im.src;const f=im.dataset.f;if(f){const want=idx;need('big-'+CH[f]).then(()=>{if(idx===want&&lb.classList.contains('on')&&window.TB&&TB[f])lbi.src=TB[f]}).catch(()=>{})}lbi.alt=im.alt;lbc.textContent=im.dataset.cap||im.alt;const one=set.length<2;document.getElementById('lbp').hidden=one;document.getElementById('lbn').hidden=one}
+function open(im){const box=im.closest('.grid,.gal,.collage,.svc');set=box?[...box.querySelectorAll('img')]:[im];idx=Math.max(0,set.indexOf(im));last=document.activeElement;show();lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('lbx').focus()}
+function close(){lb.classList.remove('on');document.body.style.overflow='';last&&last.focus&&last.focus()}
+const zoomSel='.grid img,.gal img,.collage img,.svc img';
+document.addEventListener('dblclick',e=>{const im=e.target.closest(zoomSel);if(im){e.preventDefault();open(im)}});
+if(matchMedia('(pointer:coarse)').matches)document.addEventListener('click',e=>{const im=e.target.closest(zoomSel);if(im)open(im)});
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>{idx=(idx-1+set.length)%set.length;show()};
+document.getElementById('lbn').onclick=()=>{idx=(idx+1)%set.length;show()};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'){idx=(idx+1)%set.length;show()}if(e.key==='ArrowLeft'){idx=(idx-1+set.length)%set.length;show()}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
