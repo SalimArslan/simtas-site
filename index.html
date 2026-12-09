@@ -193,10 +193,10 @@ Altınordu / ORDU</span><br><a id="map" href="#" style="color:var(--gold2)">Hari
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const get=u=>fetch(u,{cache:'no-cache'}).then(r=>r.json());
+const get=n=>fetch('/api/content/'+n,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('/content/'+n+'.json').then(r=>r.json()));
 let WA='905350168884';
 
-Promise.all([get('/content/site.json'),get('/content/projeler.json'),get('/content/taslar.json')]).then(([S,P,T])=>{
+Promise.all([get('site'),get('projeler'),get('taslar')]).then(([S,P,T])=>{
   // duyuru
   const d=S.duyuru||{};
   if(d.aktif&&d.metin){const a=$('ann');a.hidden=false;a.innerHTML=d.link?`<a href="${esc(d.link)}">${esc(d.metin)}</a>`:esc(d.metin)}
