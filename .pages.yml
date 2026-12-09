@@ -38,7 +38,10 @@ content:
       - name: hizmetler
         label: Hizmetler
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{baslik}'
         fields:
           - { name: baslik, label: "Başlık", type: string }
           - { name: aciklama, label: "Açıklama", type: text }
@@ -53,7 +56,10 @@ content:
           - name: adimlar
             label: Çalışma adımları
             type: object
-            list: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{index}. {baslik}'
             fields:
               - { name: baslik, label: "Başlık", type: string }
               - { name: aciklama, label: "Açıklama", type: string }
@@ -66,7 +72,10 @@ content:
       - name: projeler
         label: Projeler (sıralama sitede aynen görünür)
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{aciklama}'
         fields:
           - { name: foto, label: "Fotoğraf", type: image }
           - { name: aciklama, label: "Açıklama", type: string }
@@ -79,7 +88,10 @@ content:
       - name: markalar
         label: Markalar
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{ad}'
         fields:
           - { name: ad, label: "Marka / grup adı", type: string }
           - { name: tur, label: "Tür (Porselen, Kuvars, Granit...)", type: string }
@@ -87,14 +99,20 @@ content:
           - name: ozellikler
             label: Özellikler
             type: object
-            list: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{baslik}: {deger}'
             fields:
               - { name: baslik, label: "Başlık", type: string }
               - { name: deger, label: "Değer", type: string }
           - name: renkler
             label: Renkler
             type: object
-            list: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{ad}'
             fields:
               - { name: ad, label: "Renk adı", type: string }
               - { name: kod, label: "Kod (varsa)", type: string }
