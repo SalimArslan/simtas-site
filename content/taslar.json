@@ -1,0 +1,2571 @@
+{
+  "markalar": [
+    {
+      "ad": "Lamar® Porselen",
+      "tur": "Porselen",
+      "aciklama": "Isıya, neme ve lekeye dayanıklı porselen tezgah; büyük plakada kesintisiz desen ve bookmatch uygulaması.",
+      "ozellikler": [
+        {
+          "baslik": "Ebat",
+          "deger": "320×160 / 320×80 cm"
+        },
+        {
+          "baslik": "Kalınlık",
+          "deger": "12 / 15 mm"
+        },
+        {
+          "baslik": "Kullanım",
+          "deger": "Mutfak, banyo, duvar kaplama"
+        }
+      ],
+      "renkler": [
+        {
+          "ad": "Crema Nova",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/crema-nova.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Bianco Lasa",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/bianco-lasa.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Moon Grey",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/moon-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Moon White",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/moon-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Borghini",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/calacatta-borghini.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Derma",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/calacatta-derma.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Statuarietto",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/statuarietto.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Statuario Pearl",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/statuario-pearl.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Rome",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/rome.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sahara Noir",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/sahara-noir.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Marquina Venato",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/marquina-venato.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Orobico",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/orobico.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Panda White",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/panda-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Pietra Grey",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/pietra-grey.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Statuario Elite",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/statuario-elite.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Super White",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/super-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Versace Gold",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/versace-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Marquina",
+          "kod": "",
+          "gorsel": "/images/tas/lamar/marquina.jpg",
+          "ton": "k"
+        }
+      ]
+    },
+    {
+      "ad": "Belenco Kuvars",
+      "tur": "Kuvars",
+      "aciklama": "Kuvars yüzey: sert, gözeneksiz ve bakımı kolay. Mermer görünümünden düz renklere geniş seçim.",
+      "ozellikler": [
+        {
+          "baslik": "Malzeme",
+          "deger": "Kuvars yüzey"
+        },
+        {
+          "baslik": "Kullanım",
+          "deger": "Mutfak ve banyo tezgahı"
+        }
+      ],
+      "renkler": [
+        {
+          "ad": "Perla",
+          "kod": "1123",
+          "gorsel": "/images/tas/belenco/perla.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Kashmera White",
+          "kod": "4123",
+          "gorsel": "/images/tas/belenco/kashmera-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Angel White",
+          "kod": "2110",
+          "gorsel": "/images/tas/belenco/angel-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Iceberg",
+          "kod": "1110",
+          "gorsel": "/images/tas/belenco/iceberg.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carola",
+          "kod": "5114",
+          "gorsel": "/images/tas/belenco/carola.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Babilon",
+          "kod": "4558",
+          "gorsel": "/images/tas/belenco/babilon.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Aizano",
+          "kod": "4043",
+          "gorsel": "/images/tas/belenco/aizano.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Forza Füme",
+          "kod": "5050",
+          "gorsel": "/images/tas/belenco/forza-fume.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Montana",
+          "kod": "7543",
+          "gorsel": "/images/tas/belenco/montana.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Metropol Grey",
+          "kod": "7537",
+          "gorsel": "/images/tas/belenco/metropol-grey.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Spa Black",
+          "kod": "8727",
+          "gorsel": "/images/tas/belenco/spa-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Boletus",
+          "kod": "3333",
+          "gorsel": "/images/tas/belenco/boletus.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Fairy White",
+          "kod": "4227",
+          "gorsel": "/images/tas/belenco/fairy-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Mocca Mousse",
+          "kod": "5329",
+          "gorsel": "/images/tas/belenco/mocca-mousse.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Alinda",
+          "kod": "9113",
+          "gorsel": "/images/tas/belenco/alinda.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Anemon",
+          "kod": "8113",
+          "gorsel": "/images/tas/belenco/anemon.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Olympos",
+          "kod": "3618",
+          "gorsel": "/images/tas/belenco/olympos.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Elixir White",
+          "kod": "5250",
+          "gorsel": "/images/tas/belenco/elixir-white.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Juliet White",
+          "kod": "5139",
+          "gorsel": "/images/tas/belenco/juliet-white.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Kristella White",
+          "kod": "4262",
+          "gorsel": "/images/tas/belenco/kristella-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Gala Black",
+          "kod": "5751",
+          "gorsel": "/images/tas/belenco/gala-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Volcano Black",
+          "kod": "8765",
+          "gorsel": "/images/tas/belenco/volcano-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Terre Grey",
+          "kod": "4535",
+          "gorsel": "/images/tas/belenco/terre-grey.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Verona",
+          "kod": "8119",
+          "gorsel": "/images/tas/belenco/calacatta-verona.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Veneto",
+          "kod": "9119",
+          "gorsel": "/images/tas/belenco/calacatta-veneto.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Marquina Tierra",
+          "kod": "9219",
+          "gorsel": "/images/tas/belenco/marquina-tierra.jpg",
+          "ton": "k"
+        }
+      ]
+    },
+    {
+      "ad": "Anatolia · AETERNA",
+      "tur": "Porselen",
+      "aciklama": "Mermer, traverten, oniks ve terrazzo dokularında porselen yüzeyler; bookmatch ve monokrom seçenekleri.",
+      "ozellikler": [
+        {
+          "baslik": "Kalınlık",
+          "deger": "12 mm / 6 mm"
+        },
+        {
+          "baslik": "Yüzey",
+          "deger": "Parlak, honlu, saten, silk, organik mat"
+        }
+      ],
+      "renkler": [
+        {
+          "ad": "Tuscano Burgundy",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/tuscano-burgundy.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Arabescato Corchia",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/arabescato-corchia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Travertino Titanium",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/travertino-titanium.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Travertino Classico",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/travertino-classico.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Colorado Lincoln",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/colorado-lincoln.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Arabescato Vagli",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/arabescato-vagli.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Statuario",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/statuario.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Bianco Gioia",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/bianco-gioia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Montagna Grey",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/montagna-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Monoforma Moonlight",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/monoforma-moonlight.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Monoforma Oasis",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/monoforma-oasis.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Monoforma Storm",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/monoforma-storm.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Monoforma Silhouette",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/monoforma-silhouette.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Ceppo di Gre",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/ceppo-di-gre.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Terrazzo Delicato",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/terrazzo-delicato.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Gemma Bronze",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/gemma-bronze.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Picasso",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-picasso.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Viola",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-viola.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Super White",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/super-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Bianco Dior",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/bianco-dior.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Armani Noir",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/armani-noir.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Marina White",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/marina-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Oro Noir",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/oro-noir.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Grigio Quarzo",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/grigio-quarzo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Macchia Vecchia",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/macchia-vecchia.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Montagna Jade",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/montagna-jade.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Fusion White",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/fusion-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Panda",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/panda.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Carrara",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-carrara.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Pietra Imperiale",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/pietra-imperiale.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Nero Marquina",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/nero-marquina.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Ariel Bianco",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/ariel-bianco.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Cremo",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-cremo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Borghini",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-borghini.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Oro",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-oro.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Corchia",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-corchia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Forge Eleganza",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/forge-eleganza.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Calacatta Noir",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/calacatta-noir.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Verdi Alpi",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/verdi-alpi.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Foresta",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/foresta.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "French Vanilla",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/french-vanilla.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Atlantic Ocean",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/atlantic-ocean.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Bianco Stratura",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/bianco-stratura.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Crystal Bianco",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/crystal-bianco.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Cristallo",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/cristallo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Taj Mahal",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/taj-mahal.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sahara Noir",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/sahara-noir.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Lithoform Crosscut Dunes",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-crosscut-dunes.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lithoform Veincut Dunes",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-veincut-dunes.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lithoform Crosscut Vista",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-crosscut-vista.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lithoform Veincut Vista",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-veincut-vista.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lithoform Crosscut Coast",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-crosscut-coast.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lithoform Veincut Coast",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/lithoform-veincut-coast.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Serena Crater",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/serena-crater.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Serena Flint",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/serena-flint.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Serena Shale",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/serena-shale.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Publica Thunder",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/publica-thunder.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Publica Horizon",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/publica-horizon.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Publica Terrain",
+          "kod": "",
+          "gorsel": "/images/tas/aeterna/publica-terrain.jpg",
+          "ton": "b"
+        }
+      ]
+    },
+    {
+      "ad": "Coante",
+      "tur": "Mineral yüzey",
+      "aciklama": "Mermer, oniks, beton ve ahşap görünümlü mineral yüzeyler. Dört koleksiyon: Arteo, Essence, Krearte, Lumina.",
+      "ozellikler": [
+        {
+          "baslik": "Koleksiyon",
+          "deger": "Arteo · Essence · Krearte · Lumina"
+        },
+        {
+          "baslik": "Kullanım",
+          "deger": "Tezgah, banyo, duvar, zemin"
+        }
+      ],
+      "renkler": [
+        {
+          "ad": "Adira Bronze",
+          "kod": "",
+          "gorsel": "/images/tas/coante/adira-bronze.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Aetheris",
+          "kod": "",
+          "gorsel": "/images/tas/coante/aetheris.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Agalith Blue",
+          "kod": "",
+          "gorsel": "/images/tas/coante/agalith-blue.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Alastro Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/alastro-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Alavora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/alavora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Alba Longa",
+          "kod": "",
+          "gorsel": "/images/tas/coante/alba-longa.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Alba Via",
+          "kod": "",
+          "gorsel": "/images/tas/coante/alba-via.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Albinus",
+          "kod": "",
+          "gorsel": "/images/tas/coante/albinus.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Althea",
+          "kod": "",
+          "gorsel": "/images/tas/coante/althea.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Andarin Ash",
+          "kod": "",
+          "gorsel": "/images/tas/coante/andarin-ash.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Andarin Via",
+          "kod": "",
+          "gorsel": "/images/tas/coante/andarin-via.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Arcana",
+          "kod": "",
+          "gorsel": "/images/tas/coante/arcana.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Archenya",
+          "kod": "",
+          "gorsel": "/images/tas/coante/archenya.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Argemyst",
+          "kod": "",
+          "gorsel": "/images/tas/coante/argemyst.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Arte Black",
+          "kod": "",
+          "gorsel": "/images/tas/coante/arte-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Asterova",
+          "kod": "",
+          "gorsel": "/images/tas/coante/asterova.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Auronis Lunae",
+          "kod": "",
+          "gorsel": "/images/tas/coante/auronis-lunae.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Bianco Lassa Lux",
+          "kod": "",
+          "gorsel": "/images/tas/coante/bianco-lassa-lux.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Blue Mountain Gusto",
+          "kod": "",
+          "gorsel": "/images/tas/coante/blue-mountain-gusto.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Borghini Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/borghini-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Borghini Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/borghini-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Arlena",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-arlena.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Athena",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-athena.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Aurora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-aurora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Aurora Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-aurora-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Azulora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-azulora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Bellus",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-bellus.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Blanvera",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-blanvera.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Calacatta Caverno",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-caverno.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Claire",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-claire.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Claire Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-claire-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Cyanora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-cyanora.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Calacatta Dorado",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-dorado.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Edera",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-edera.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Fiero",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-fiero.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Florance Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-florance-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Fluvia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-fluvia.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Ivy Green",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-ivy-green.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Jade",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-jade.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Loren",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-loren.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Magranis",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-magranis.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Maia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-maia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Malvenia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-malvenia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Miranda",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-miranda.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Mono",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-mono.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Nisus",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-nisus.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Calacatta Nomada",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-nomada.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Phoenix",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-phoenix.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Riviera Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-riviera-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Sennas",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-sennas.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Solara Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-solara-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calacatta Solideria",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-solideria.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Stravena",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-stravena.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Valoria",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-valoria.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Calacatta Vivaldi",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-vivaldi.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Calacatta Vivaldi Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calacatta-vivaldi-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Calavon",
+          "kod": "",
+          "gorsel": "/images/tas/coante/calavon.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Camel Via",
+          "kod": "",
+          "gorsel": "/images/tas/coante/camel-via.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Cantovivo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cantovivo.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Canyon Pebbless",
+          "kod": "",
+          "gorsel": "/images/tas/coante/canyon-pebbless.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carrara Aravelle",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-aravelle.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carrara Aurion",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-aurion.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carrara Calmira",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-calmira.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carrara Lysor",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-lysor.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Carrara Oro",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-oro.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Carrara Oro Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-oro-ultra.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Carrara Whirva",
+          "kod": "",
+          "gorsel": "/images/tas/coante/carrara-whirva.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Cathara Bronze",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cathara-bronze.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Cathara Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cathara-grey.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Celadonis",
+          "kod": "",
+          "gorsel": "/images/tas/coante/celadonis.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Concordia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/concordia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Concordia Maxia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/concordia-maxia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Cosmic",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cosmic.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Cracked Calacatta",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cracked-calacatta.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Cristabella",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cristabella.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Cristaluna",
+          "kod": "",
+          "gorsel": "/images/tas/coante/cristaluna.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Crysola",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crysola.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Crystal Carrara",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crystal-carrara.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Crystal Carrara Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crystal-carrara-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Crystello",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crystello.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Crystello Solenne",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crystello-solenne.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Crystello Vetra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/crystello-vetra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Dark Shade",
+          "kod": "",
+          "gorsel": "/images/tas/coante/dark-shade.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Diana Brown",
+          "kod": "",
+          "gorsel": "/images/tas/coante/diana-brown.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Dravone",
+          "kod": "",
+          "gorsel": "/images/tas/coante/dravone.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Dravone Brown",
+          "kod": "",
+          "gorsel": "/images/tas/coante/dravone-brown.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Dravone Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/dravone-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Dreamy",
+          "kod": "",
+          "gorsel": "/images/tas/coante/dreamy.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Elanora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/elanora.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Elvare",
+          "kod": "",
+          "gorsel": "/images/tas/coante/elvare.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Elyra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/elyra.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Elysee",
+          "kod": "",
+          "gorsel": "/images/tas/coante/elysee.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Etherion",
+          "kod": "",
+          "gorsel": "/images/tas/coante/etherion.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Etherion Green",
+          "kod": "",
+          "gorsel": "/images/tas/coante/etherion-green.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Etherion Light",
+          "kod": "",
+          "gorsel": "/images/tas/coante/etherion-light.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Fiolente",
+          "kod": "",
+          "gorsel": "/images/tas/coante/fiolente.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Fiorisca",
+          "kod": "",
+          "gorsel": "/images/tas/coante/fiorisca.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Flarion",
+          "kod": "",
+          "gorsel": "/images/tas/coante/flarion.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Frost Vale",
+          "kod": "",
+          "gorsel": "/images/tas/coante/frost-vale.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Gaia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/gaia.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Glacier Amethyst",
+          "kod": "",
+          "gorsel": "/images/tas/coante/glacier-amethyst.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Glacier Blue",
+          "kod": "",
+          "gorsel": "/images/tas/coante/glacier-blue.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Gravine Astra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/gravine-astra.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Gravine Nova",
+          "kod": "",
+          "gorsel": "/images/tas/coante/gravine-nova.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Grazia More",
+          "kod": "",
+          "gorsel": "/images/tas/coante/grazia-more.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Grazia More Beige",
+          "kod": "",
+          "gorsel": "/images/tas/coante/grazia-more-beige.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Hielo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/hielo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Hygassos",
+          "kod": "",
+          "gorsel": "/images/tas/coante/hygassos.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Idyma",
+          "kod": "",
+          "gorsel": "/images/tas/coante/idyma.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Infigo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/infigo.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Iola Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/iola-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Iola Smoke",
+          "kod": "",
+          "gorsel": "/images/tas/coante/iola-smoke.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Iola White",
+          "kod": "",
+          "gorsel": "/images/tas/coante/iola-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Kalliope",
+          "kod": "",
+          "gorsel": "/images/tas/coante/kalliope.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Karvenyx",
+          "kod": "",
+          "gorsel": "/images/tas/coante/karvenyx.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Kaunos",
+          "kod": "",
+          "gorsel": "/images/tas/coante/kaunos.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Kavros",
+          "kod": "",
+          "gorsel": "/images/tas/coante/kavros.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Keramos",
+          "kod": "",
+          "gorsel": "/images/tas/coante/keramos.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Kiria",
+          "kod": "",
+          "gorsel": "/images/tas/coante/kiria.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Lavora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/lavora.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Liscia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/liscia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Luna Cotton",
+          "kod": "",
+          "gorsel": "/images/tas/coante/luna-cotton.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Luna Opal",
+          "kod": "",
+          "gorsel": "/images/tas/coante/luna-opal.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Lux Tetra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/lux-tetra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Magnetite",
+          "kod": "",
+          "gorsel": "/images/tas/coante/magnetite.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Magnificent",
+          "kod": "",
+          "gorsel": "/images/tas/coante/magnificent.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Majestic Brown",
+          "kod": "",
+          "gorsel": "/images/tas/coante/majestic-brown.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Majestic Brown Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/majestic-brown-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Marco Polo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/marco-polo.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Marelio",
+          "kod": "",
+          "gorsel": "/images/tas/coante/marelio.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Marentis",
+          "kod": "",
+          "gorsel": "/images/tas/coante/marentis.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Marizia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/marizia.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Midnora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/midnora.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Milet",
+          "kod": "",
+          "gorsel": "/images/tas/coante/milet.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Mirella Pearl",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mirella-pearl.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Mirella Sky",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mirella-sky.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Mirexia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mirexia.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Mold Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mold-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Mold Light Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mold-light-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Molgarth",
+          "kod": "",
+          "gorsel": "/images/tas/coante/molgarth.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Molthera",
+          "kod": "",
+          "gorsel": "/images/tas/coante/molthera.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Monira",
+          "kod": "",
+          "gorsel": "/images/tas/coante/monira.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Morvian",
+          "kod": "",
+          "gorsel": "/images/tas/coante/morvian.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Mycaryna",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mycaryna.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Mystic Blue",
+          "kod": "",
+          "gorsel": "/images/tas/coante/mystic-blue.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Narcissus",
+          "kod": "",
+          "gorsel": "/images/tas/coante/narcissus.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Naura",
+          "kod": "",
+          "gorsel": "/images/tas/coante/naura.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Nerissa",
+          "kod": "",
+          "gorsel": "/images/tas/coante/nerissa.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Neroxa",
+          "kod": "",
+          "gorsel": "/images/tas/coante/neroxa.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Nidusa",
+          "kod": "",
+          "gorsel": "/images/tas/coante/nidusa.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Nimboria White",
+          "kod": "",
+          "gorsel": "/images/tas/coante/nimboria-white.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Nocturne",
+          "kod": "",
+          "gorsel": "/images/tas/coante/nocturne.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Novarion",
+          "kod": "",
+          "gorsel": "/images/tas/coante/novarion.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Novarion Bronze",
+          "kod": "",
+          "gorsel": "/images/tas/coante/novarion-bronze.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Novarion Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/novarion-gold.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Novarion Silver",
+          "kod": "",
+          "gorsel": "/images/tas/coante/novarion-silver.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Olvenith",
+          "kod": "",
+          "gorsel": "/images/tas/coante/olvenith.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Ondablu",
+          "kod": "",
+          "gorsel": "/images/tas/coante/ondablu.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Onyra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/onyra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Orange Bourbon Gusto",
+          "kod": "",
+          "gorsel": "/images/tas/coante/orange-bourbon-gusto.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Orianth",
+          "kod": "",
+          "gorsel": "/images/tas/coante/orianth.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Orion Halo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/orion-halo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Orva Smoke",
+          "kod": "",
+          "gorsel": "/images/tas/coante/orva-smoke.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Petra Pax",
+          "kod": "",
+          "gorsel": "/images/tas/coante/petra-pax.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Petra Taj",
+          "kod": "",
+          "gorsel": "/images/tas/coante/petra-taj.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Plumora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/plumora.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Poseidra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/poseidra.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Pure Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/pure-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Pure Light Beige",
+          "kod": "",
+          "gorsel": "/images/tas/coante/pure-light-beige.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Rayo Fuerte",
+          "kod": "",
+          "gorsel": "/images/tas/coante/rayo-fuerte.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Regina",
+          "kod": "",
+          "gorsel": "/images/tas/coante/regina.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Regulus",
+          "kod": "",
+          "gorsel": "/images/tas/coante/regulus.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Roveta",
+          "kod": "",
+          "gorsel": "/images/tas/coante/roveta.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sabbia Luna",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sabbia-luna.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Sandy Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sandy-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Saphirra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/saphirra.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Saravento",
+          "kod": "",
+          "gorsel": "/images/tas/coante/saravento.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Selenor",
+          "kod": "",
+          "gorsel": "/images/tas/coante/selenor.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Selvion",
+          "kod": "",
+          "gorsel": "/images/tas/coante/selvion.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sendiotti",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sendiotti.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Silora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Silva Wood Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silva-wood-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Silva Wood Light",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silva-wood-light.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Silva Wood White",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silva-wood-white.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Silvalis Green",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silvalis-green.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Silver Travertine",
+          "kod": "",
+          "gorsel": "/images/tas/coante/silver-travertine.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Skylora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/skylora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Skyriss",
+          "kod": "",
+          "gorsel": "/images/tas/coante/skyriss.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Snow Flake",
+          "kod": "",
+          "gorsel": "/images/tas/coante/snow-flake.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Solesta",
+          "kod": "",
+          "gorsel": "/images/tas/coante/solesta.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Solivante",
+          "kod": "",
+          "gorsel": "/images/tas/coante/solivante.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Solmarin",
+          "kod": "",
+          "gorsel": "/images/tas/coante/solmarin.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Sorelia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sorelia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Starlet",
+          "kod": "",
+          "gorsel": "/images/tas/coante/starlet.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Steam White",
+          "kod": "",
+          "gorsel": "/images/tas/coante/steam-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Storia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/storia.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Storia Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/storia-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Strataveris",
+          "kod": "",
+          "gorsel": "/images/tas/coante/strataveris.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sunlight Muse",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sunlight-muse.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Sylvona",
+          "kod": "",
+          "gorsel": "/images/tas/coante/sylvona.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Talia Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/talia-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Tenera Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/tenera-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Teravia White",
+          "kod": "",
+          "gorsel": "/images/tas/coante/teravia-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Terranova",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terranova.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Terrazzo Grande",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terrazzo-grande.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Terrazzo Mezzo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terrazzo-mezzo.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Terrazzo Mini",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terrazzo-mini.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Terrazzo Mystro",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terrazzo-mystro.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Terrazzo Piccolo",
+          "kod": "",
+          "gorsel": "/images/tas/coante/terrazzo-piccolo.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Thalora",
+          "kod": "",
+          "gorsel": "/images/tas/coante/thalora.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Thunder",
+          "kod": "",
+          "gorsel": "/images/tas/coante/thunder.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Thunder Ultra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/thunder-ultra.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Twizzle Gold",
+          "kod": "",
+          "gorsel": "/images/tas/coante/twizzle-gold.jpg",
+          "ton": "y"
+        },
+        {
+          "ad": "Twizzle Grey",
+          "kod": "",
+          "gorsel": "/images/tas/coante/twizzle-grey.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Twizzle Ice",
+          "kod": "",
+          "gorsel": "/images/tas/coante/twizzle-ice.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Twizzle Moss",
+          "kod": "",
+          "gorsel": "/images/tas/coante/twizzle-moss.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Valtheris",
+          "kod": "",
+          "gorsel": "/images/tas/coante/valtheris.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Vandera Brown",
+          "kod": "",
+          "gorsel": "/images/tas/coante/vandera-brown.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Velluna",
+          "kod": "",
+          "gorsel": "/images/tas/coante/velluna.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Velora Muscles",
+          "kod": "",
+          "gorsel": "/images/tas/coante/velora-muscles.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Verdenia",
+          "kod": "",
+          "gorsel": "/images/tas/coante/verdenia.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Vianella",
+          "kod": "",
+          "gorsel": "/images/tas/coante/vianella.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Virelya",
+          "kod": "",
+          "gorsel": "/images/tas/coante/virelya.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Virentis",
+          "kod": "",
+          "gorsel": "/images/tas/coante/virentis.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Yalethra",
+          "kod": "",
+          "gorsel": "/images/tas/coante/yalethra.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Zafiro Verde",
+          "kod": "",
+          "gorsel": "/images/tas/coante/zafiro-verde.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Zenit",
+          "kod": "",
+          "gorsel": "/images/tas/coante/zenit.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Zerunith",
+          "kod": "",
+          "gorsel": "/images/tas/coante/zerunith.jpg",
+          "ton": "g"
+        }
+      ]
+    },
+    {
+      "ad": "Doğal Granit",
+      "tur": "Granit",
+      "aciklama": "Yerli ve ithal doğal granitler: çizilmeye ve ısıya en dayanıklı tezgah malzemelerinden. Her plaka doğal olarak birbirinden farklıdır.",
+      "ozellikler": [
+        {
+          "baslik": "Menşe",
+          "deger": "Türkiye, Brezilya, Hindistan, İskandinavya ve diğerleri"
+        },
+        {
+          "baslik": "Kullanım",
+          "deger": "Mutfak tezgahı, merdiven, denizlik, dış mekan"
+        }
+      ],
+      "renkler": [
+        {
+          "ad": "Santiago Red",
+          "kod": "",
+          "gorsel": "/images/tas/granit/santiago-red.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Verde Star",
+          "kod": "",
+          "gorsel": "/images/tas/granit/verde-star.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Verde Marinace",
+          "kod": "",
+          "gorsel": "/images/tas/granit/verde-marinace.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Crema Porrino",
+          "kod": "",
+          "gorsel": "/images/tas/granit/crema-porrino.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Hisar Gri",
+          "kod": "",
+          "gorsel": "/images/tas/granit/hisar-gri.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Verde Bahia",
+          "kod": "",
+          "gorsel": "/images/tas/granit/verde-bahia.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Giresun Vizon",
+          "kod": "",
+          "gorsel": "/images/tas/granit/giresun-vizon.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Giallo SF Real",
+          "kod": "",
+          "gorsel": "/images/tas/granit/giallo-sf-real.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Bergama Gri",
+          "kod": "",
+          "gorsel": "/images/tas/granit/bergama-gri.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Rosy Pink",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rosy-pink.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Raw Silk",
+          "kod": "",
+          "gorsel": "/images/tas/granit/raw-silk.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Verde Butterfly",
+          "kod": "",
+          "gorsel": "/images/tas/granit/verde-butterfly.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "White Galaxy",
+          "kod": "",
+          "gorsel": "/images/tas/granit/white-galaxy.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Ivory Fantasy",
+          "kod": "",
+          "gorsel": "/images/tas/granit/ivory-fantasy.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Kashmir White",
+          "kod": "",
+          "gorsel": "/images/tas/granit/kashmir-white.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Ice Sparkle",
+          "kod": "",
+          "gorsel": "/images/tas/granit/ice-sparkle.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Bahama Blue",
+          "kod": "",
+          "gorsel": "/images/tas/granit/bahama-blue.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Blue Pearl (HQ Plus)",
+          "kod": "",
+          "gorsel": "/images/tas/granit/blue-pearl-hq-plus.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Emerald Pearl",
+          "kod": "",
+          "gorsel": "/images/tas/granit/emerald-pearl.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Absolute Black",
+          "kod": "",
+          "gorsel": "/images/tas/granit/absolute-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Giallo Fiorito",
+          "kod": "",
+          "gorsel": "/images/tas/granit/giallo-fiorito.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Baltic Green",
+          "kod": "",
+          "gorsel": "/images/tas/granit/baltic-green.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Crema Imperial",
+          "kod": "",
+          "gorsel": "/images/tas/granit/crema-imperial.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Azul Platino",
+          "kod": "",
+          "gorsel": "/images/tas/granit/azul-platino.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "White Forest",
+          "kod": "",
+          "gorsel": "/images/tas/granit/white-forest.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Blue Baracuda",
+          "kod": "",
+          "gorsel": "/images/tas/granit/blue-baracuda.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Diamond Galaxy",
+          "kod": "",
+          "gorsel": "/images/tas/granit/diamond-galaxy.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Via Lactea",
+          "kod": "",
+          "gorsel": "/images/tas/granit/via-lactea.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Verde Lara",
+          "kod": "",
+          "gorsel": "/images/tas/granit/verde-lara.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Cosmos",
+          "kod": "",
+          "gorsel": "/images/tas/granit/cosmos.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Star Galaxy",
+          "kod": "",
+          "gorsel": "/images/tas/granit/star-galaxy.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Labradorite Bianco",
+          "kod": "",
+          "gorsel": "/images/tas/granit/labradorite-bianco.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Balaban Green",
+          "kod": "",
+          "gorsel": "/images/tas/granit/balaban-green.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Solarius",
+          "kod": "",
+          "gorsel": "/images/tas/granit/solarius.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Rosavel",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rosavel.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Shivakashi",
+          "kod": "",
+          "gorsel": "/images/tas/granit/shivakashi.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Rosa Porrino",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rosa-porrino.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Red Fantasy",
+          "kod": "",
+          "gorsel": "/images/tas/granit/red-fantasy.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Purple Rain",
+          "kod": "",
+          "gorsel": "/images/tas/granit/purple-rain.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Cat Eyes",
+          "kod": "",
+          "gorsel": "/images/tas/granit/cat-eyes.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Porto Rosa",
+          "kod": "",
+          "gorsel": "/images/tas/granit/porto-rosa.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Multicolor Red",
+          "kod": "",
+          "gorsel": "/images/tas/granit/multicolor-red.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Meteorus",
+          "kod": "",
+          "gorsel": "/images/tas/granit/meteorus.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "New Veneation Gold",
+          "kod": "",
+          "gorsel": "/images/tas/granit/new-veneation-gold.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Matrix",
+          "kod": "",
+          "gorsel": "/images/tas/granit/matrix.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Ouro Brasil",
+          "kod": "",
+          "gorsel": "/images/tas/granit/ouro-brasil.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Lady Dream",
+          "kod": "",
+          "gorsel": "/images/tas/granit/lady-dream.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Nova Black",
+          "kod": "",
+          "gorsel": "/images/tas/granit/nova-black.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Labradorite",
+          "kod": "",
+          "gorsel": "/images/tas/granit/labradorite.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Blue Pearl Light",
+          "kod": "",
+          "gorsel": "/images/tas/granit/blue-pearl-light.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Tan Brown",
+          "kod": "",
+          "gorsel": "/images/tas/granit/tan-brown.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Green Paradise",
+          "kod": "",
+          "gorsel": "/images/tas/granit/green-paradise.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "New Imperial Red",
+          "kod": "",
+          "gorsel": "/images/tas/granit/new-imperial-red.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Giallo Argento",
+          "kod": "",
+          "gorsel": "/images/tas/granit/giallo-argento.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Copacabana",
+          "kod": "",
+          "gorsel": "/images/tas/granit/copacabana.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Blue Eyes",
+          "kod": "",
+          "gorsel": "/images/tas/granit/blue-eyes.jpg",
+          "ton": "c"
+        },
+        {
+          "ad": "Colonial White",
+          "kod": "",
+          "gorsel": "/images/tas/granit/colonial-white.jpg",
+          "ton": "w"
+        },
+        {
+          "ad": "Aksaray Yaylak",
+          "kod": "",
+          "gorsel": "/images/tas/granit/aksaray-yaylak.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Colombo Juparana",
+          "kod": "",
+          "gorsel": "/images/tas/granit/colombo-juparana.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Brown Pearl",
+          "kod": "",
+          "gorsel": "/images/tas/granit/brown-pearl.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Rosa Beta",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rosa-beta.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Blue Pearl Gt",
+          "kod": "",
+          "gorsel": "/images/tas/granit/blue-pearl-gt.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Azul Bahia",
+          "kod": "",
+          "gorsel": "/images/tas/granit/azul-bahia.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Black Forest",
+          "kod": "",
+          "gorsel": "/images/tas/granit/black-forest.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Cosmus",
+          "kod": "",
+          "gorsel": "/images/tas/granit/cosmus.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Baltic Brown",
+          "kod": "",
+          "gorsel": "/images/tas/granit/baltic-brown.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Barocco",
+          "kod": "",
+          "gorsel": "/images/tas/granit/barocco.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Balmoral Red",
+          "kod": "",
+          "gorsel": "/images/tas/granit/balmoral-red.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Arizona Gold",
+          "kod": "",
+          "gorsel": "/images/tas/granit/arizona-gold.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Ankara Füme",
+          "kod": "",
+          "gorsel": "/images/tas/granit/ankara-fume.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Belvedere",
+          "kod": "",
+          "gorsel": "/images/tas/granit/belvedere.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Amazonite",
+          "kod": "",
+          "gorsel": "/images/tas/granit/amazonite.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Amadeus",
+          "kod": "",
+          "gorsel": "/images/tas/granit/amadeus.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Rain Forest Brown",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rain-forest-brown.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Botanic Green",
+          "kod": "",
+          "gorsel": "/images/tas/granit/botanic-green.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Labradorite Blue",
+          "kod": "",
+          "gorsel": "/images/tas/granit/labradorite-blue.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Black Marinace",
+          "kod": "",
+          "gorsel": "/images/tas/granit/black-marinace.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Metallic",
+          "kod": "",
+          "gorsel": "/images/tas/granit/metallic.jpg",
+          "ton": "k"
+        },
+        {
+          "ad": "Rain Forest Green",
+          "kod": "",
+          "gorsel": "/images/tas/granit/rain-forest-green.jpg",
+          "ton": "b"
+        },
+        {
+          "ad": "Sodalite",
+          "kod": "",
+          "gorsel": "/images/tas/granit/sodalite.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Viscont White",
+          "kod": "",
+          "gorsel": "/images/tas/granit/viscont-white.jpg",
+          "ton": "g"
+        },
+        {
+          "ad": "Bianco Sardo",
+          "kod": "",
+          "gorsel": "/images/tas/granit/bianco-sardo.jpg",
+          "ton": "g"
+        }
+      ]
+    }
+  ]
+}

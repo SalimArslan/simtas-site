@@ -1,0 +1,68 @@
+{
+  "duyuru": {
+    "aktif": false,
+    "metin": "Aralık ayına özel tezgah siparişlerinde ücretsiz keşif!",
+    "link": "#iletisim"
+  },
+  "iletisim": {
+    "telefon": "0535 016 88 84",
+    "whatsapp": "905350168884",
+    "adres": "Karapınar OSB Mah. 1167 Sok. No:8/B2\nAltınordu / ORDU",
+    "harita": "https://www.google.com/maps/search/?api=1&query=Karap%C4%B1nar+OSB+1167+Sokak+Alt%C4%B1nordu+Ordu",
+    "instagram": "simtasgranit"
+  },
+  "giris": {
+    "baslik": "Mutfağınızın taşını *Ordu'da* ölçüyor, kesiyor, uyguluyoruz.",
+    "aciklama": "Granit, porselen ve kuvars tezgah; banyo lavabosu, yemek masası ve bar tezgahı. Kendi atölyemizde ölçüye özel işçilik.",
+    "gorseller": [
+      "/images/projeler/mutfak-calacatta.jpg",
+      "/images/projeler/lavabo.jpg",
+      "/images/projeler/yemek-masasi.jpg"
+    ]
+  },
+  "hizmetler": [
+    {
+      "baslik": "Mutfak tezgahı",
+      "aciklama": "L, U ve ada tezgah; ocak ve evye kesimleri, eviyeye uygun detaylar.",
+      "foto": "/images/projeler/ada-tezgah-gri.jpg"
+    },
+    {
+      "baslik": "Tezgah arası kaplama",
+      "aciklama": "Tezgahla aynı plakadan, damar devamlılığı gözetilerek duvar kaplaması.",
+      "foto": "/images/projeler/mutfak-krem.jpg"
+    },
+    {
+      "baslik": "Banyo ve lavabo",
+      "aciklama": "Ölçüye özel gömme veya oluklu lavabo, banyo tezgahı ve dolap üstü.",
+      "foto": "/images/projeler/lavabo.jpg"
+    },
+    {
+      "baslik": "Masa ve bar tezgahı",
+      "aciklama": "Yemek masası tablası, kafe ve bar tezgahları, ticari projeler.",
+      "foto": "/images/projeler/bar-tezgah.jpg"
+    }
+  ],
+  "atolye": {
+    "baslik": "Kendi atölyemizde işliyoruz",
+    "aciklama": "Plakalar Karapınar OSB'deki atölyemizde kesilir, kenarı işlenir, ocak ve lavabo boşlukları açılır.",
+    "foto": "/images/atolye.jpg",
+    "adimlar": [
+      {
+        "baslik": "Keşif ve ölçü",
+        "aciklama": "Mutfağınızın ölçüsünü yerinde alıyoruz."
+      },
+      {
+        "baslik": "Taş seçimi",
+        "aciklama": "Bütçe ve kullanıma göre porselen, kuvars ya da granit."
+      },
+      {
+        "baslik": "Kesim ve işçilik",
+        "aciklama": "Ölçüye göre kesim, kenar profili, evye ve ocak açılımı."
+      },
+      {
+        "baslik": "Montaj",
+        "aciklama": "Yerinde uygulama ve son kontroller."
+      }
+    ]
+  }
+}

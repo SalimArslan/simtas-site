@@ -1,0 +1,48 @@
+{
+  "projeler": [
+    {
+      "foto": "/images/projeler/mutfak-calacatta.jpg",
+      "aciklama": "Beyaz mermer görünümlü tezgah ve tezgah arası"
+    },
+    {
+      "foto": "/images/projeler/ada-tezgah-gri.jpg",
+      "aciklama": "Gri ada tezgahlı açık mutfak"
+    },
+    {
+      "foto": "/images/projeler/mutfak-beyaz-mermer.jpg",
+      "aciklama": "Altın damarlı beyaz tezgah ve duvar"
+    },
+    {
+      "foto": "/images/projeler/lavabo.jpg",
+      "aciklama": "Oluklu banyo lavabosu, duvardan armatür"
+    },
+    {
+      "foto": "/images/projeler/bar-tezgah.jpg",
+      "aciklama": "Taş duvar önünde bar tezgahı"
+    },
+    {
+      "foto": "/images/projeler/yemek-masasi.jpg",
+      "aciklama": "Mermer desenli yemek masası"
+    },
+    {
+      "foto": "/images/projeler/mutfak-krem.jpg",
+      "aciklama": "Deniz manzaralı krem mutfak"
+    },
+    {
+      "foto": "/images/projeler/mutfak-antrasit.jpg",
+      "aciklama": "Antrasit mutfakta koyu tezgah ve ada"
+    },
+    {
+      "foto": "/images/projeler/granit-tezgah.jpg",
+      "aciklama": "Gri granit L tezgah"
+    },
+    {
+      "foto": "/images/projeler/mutfak-beyaz.jpg",
+      "aciklama": "Beyaz tezgah ve tezgah arası"
+    },
+    {
+      "foto": "/images/projeler/mutfak-bej.jpg",
+      "aciklama": "Bej U mutfak tezgahı"
+    }
+  ]
+}

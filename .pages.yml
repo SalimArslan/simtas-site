@@ -1,0 +1,112 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Genel ayarlar (iletişim, duyuru, metinler)
+    type: file
+    path: content/site.json
+    fields:
+      - name: duyuru
+        label: Duyuru şeridi
+        type: object
+        fields:
+          - { name: aktif, label: "Duyuru gösterilsin mi?", type: boolean }
+          - { name: metin, label: "Duyuru metni", type: string }
+          - { name: link, label: "Tıklanınca gidilecek adres (boş bırakılabilir, örn. #iletisim)", type: string }
+      - name: iletisim
+        label: İletişim bilgileri
+        type: object
+        fields:
+          - { name: telefon, label: "Telefon (görünen)", type: string }
+          - { name: whatsapp, label: "WhatsApp numarası (sadece rakam, örn. 905350168884)", type: string }
+          - { name: adres, label: "Adres", type: text }
+          - { name: harita, label: "Google Haritalar linki", type: string }
+          - { name: instagram, label: "Instagram kullanıcı adı", type: string }
+      - name: giris
+        label: Giriş bölümü
+        type: object
+        fields:
+          - { name: baslik, label: "Başlık (*yıldız arası* altın renkli olur)", type: string }
+          - { name: aciklama, label: "Açıklama", type: text }
+          - name: gorseller
+            label: Giriş görselleri (ilk 3 görsel kullanılır)
+            type: image
+            options:
+              multiple: true
+      - name: hizmetler
+        label: Hizmetler
+        type: object
+        list: true
+        fields:
+          - { name: baslik, label: "Başlık", type: string }
+          - { name: aciklama, label: "Açıklama", type: text }
+          - { name: foto, label: "Fotoğraf", type: image }
+      - name: atolye
+        label: Atölye bölümü
+        type: object
+        fields:
+          - { name: baslik, label: "Başlık", type: string }
+          - { name: aciklama, label: "Açıklama", type: text }
+          - { name: foto, label: "Fotoğraf", type: image }
+          - name: adimlar
+            label: Çalışma adımları
+            type: object
+            list: true
+            fields:
+              - { name: baslik, label: "Başlık", type: string }
+              - { name: aciklama, label: "Açıklama", type: string }
+
+  - name: projeler
+    label: Proje fotoğrafları
+    type: file
+    path: content/projeler.json
+    fields:
+      - name: projeler
+        label: Projeler (sıralama sitede aynen görünür)
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: "Fotoğraf", type: image }
+          - { name: aciklama, label: "Açıklama", type: string }
+
+  - name: taslar
+    label: Taş kartelası
+    type: file
+    path: content/taslar.json
+    fields:
+      - name: markalar
+        label: Markalar
+        type: object
+        list: true
+        fields:
+          - { name: ad, label: "Marka / grup adı", type: string }
+          - { name: tur, label: "Tür (Porselen, Kuvars, Granit...)", type: string }
+          - { name: aciklama, label: "Açıklama", type: text }
+          - name: ozellikler
+            label: Özellikler
+            type: object
+            list: true
+            fields:
+              - { name: baslik, label: "Başlık", type: string }
+              - { name: deger, label: "Değer", type: string }
+          - name: renkler
+            label: Renkler
+            type: object
+            list: true
+            fields:
+              - { name: ad, label: "Renk adı", type: string }
+              - { name: kod, label: "Kod (varsa)", type: string }
+              - { name: gorsel, label: "Görsel", type: image }
+              - name: ton
+                label: Ton (filtre için)
+                type: select
+                options:
+                  values:
+                    - { value: w, label: Beyaz / açık }
+                    - { value: g, label: Gri }
+                    - { value: k, label: Siyah / koyu }
+                    - { value: b, label: Bej / kahve }
+                    - { value: y, label: Altın damarlı }
+                    - { value: c, label: Renkli }
